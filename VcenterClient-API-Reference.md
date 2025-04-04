@@ -37,7 +37,7 @@
 - **addNetwork(string $vmId, int $unitNumber, string $portgroupKey, string $switchUuid)** - Add a network adapter
 - **editNetwork(string $vmId, string $portgroupKey, string $switchUuid, string $macAddress, int $key, string $addressType, bool $forceConnected, bool $startConnected, bool $connected)** - Modify network adapter settings
 
-#### CD/DVD Operations
+#### ISO Operations
 - **mountIso(string $vmId, string $fileName, int $key, int $controllerKey, string $datastore)** - Mount an ISO to a VM
 - **unmountIso(string $vmId, int $key, int $controllerKey)** - Unmount an ISO from a VM
 - **mountToolsInstaller(string $vmId)** - Mount VMware Tools installer
